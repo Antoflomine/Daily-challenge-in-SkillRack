@@ -12,7 +12,6 @@ public class Main
 	    String y="";
 	    for(int i=n-1;i>=0;i--){
 	        y+=arr[i];
-	     
 	    }
 		System.out.println(y);
 	}
